@@ -1,20 +1,20 @@
 {
-  "name": "carelytics",
-  "package": "carelytics",
-  "version": "1.0.0",
-  "title": "مكتبة carelytics — مكتبة carelytics للغة APL للغة APL",
-  "description": "مكتبة carelytics للغة APL. كلمات عربية للغة APL تلف حزمة carelytics.",
-  "entry": "carelytics_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "carelytics"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "carelytics"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-carelytics"
+ "name": "carelytics",
+ "package": "carelytics",
+ "version": "1.0.0",
+ "title": "مكتبة carelytics للغة APL",
+ "description": "مكتبة carelytics للغة APL. كلمات عربية للغة APL تلف حزمة carelytics.",
+ "entry": "carelytics_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "carelytics"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "carelytics"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-carelytics"
 }
