@@ -3,7 +3,7 @@
  "package": "carelytics",
  "version": "1.0.0",
  "title": "مكتبة carelytics للغة APL",
- "description": "مكتبة carelytics للغة APL. كلمات عربية للغة APL تلف حزمة carelytics.",
+ "description": "تحليل بيانات الرعاية الصحية بأسماء عربية: إخفاء هوية المرضى، ومعدل إعادة الدخول.",
  "entry": "carelytics_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
